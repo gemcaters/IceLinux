@@ -1,30 +1,30 @@
-IceLinux (Formerly Known as PineLinux)
+# IceLinux (Formerly Known as PineLinux)
 
 - No longer based on Debian. Now built from scratch.
 
-Notice
+# Notice
 
 - If you dislike vibe-coded projects, feel free to skip this repository.
 - This distro is currently pre-alpha. Expect bugs when the ISO is published.
 
-State - Phase 1
+# State - Phase 1
 
 - [X] BusyBox
 - [X] Binutils
-- [] Glibc (Configured)
-- [] GCC (Stripped down)
+- [ ] Glibc (Configured)
+- [ ] GCC (Stripped down)
 
-Roadmap
+## Roadmap
 
-Phase 2: ISO Build and Boot
+### Phase 2: ISO Build and Boot
 
 - [X] Limine
 - [X] OpenRC
 - [ ] More components may be added.
 
-Phase 3: Installer
+### Phase 3: Installer
 
-- [] Build a terminal-based installer using "dialog".
+- [ ] Build a terminal-based installer using "dialog".
 - [ ] Detect disks and configure partitions.
 - [X] Format and mount filesystems.
 - [X] Install the IceLinux base system, kernel, and bootloader.
