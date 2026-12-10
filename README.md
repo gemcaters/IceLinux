@@ -18,16 +18,16 @@
 
 ### Phase 2: ISO Build and Boot
 
-- [X] Limine
-- [X] OpenRC
+- [ ] Limine
+- [ ] OpenRC
 - [ ] More components may be added.
 
 ### Phase 3: Installer
 
 - [ ] Build a terminal-based installer using "dialog".
 - [ ] Detect disks and configure partitions.
-- [X] Format and mount filesystems.
-- [X] Install the IceLinux base system, kernel, and bootloader.
-- [X] Configure users, passwords, locale, timezone, and networking.
-- [X] Generate Limine boot entries.
-- [X] Test installation and reboot.
+- [ ] Format and mount filesystems.
+- [ ] Install the IceLinux base system, kernel, and bootloader.
+- [ ] Configure users, passwords, locale, timezone, and networking.
+- [ ] Generate Limine boot entries.
+- [ ] Test installation and reboot.
