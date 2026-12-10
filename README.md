@@ -12,8 +12,8 @@
 
 - [X] BusyBox
 - [X] Binutils
-- [ ] Glibc (Configured)
-- [X] GCC (Stripped down) (In progress)
+- [ ] Glibc (Configured) (Waiting fix)
+- [ ] GCC (Stripped down) (Pending fix)
 - [ ] Linux LTS
 
 ## Roadmap
