@@ -9,4 +9,7 @@
 - Binutil [✓]
 - Glibc [!] (Configured)
 - GCC (stripped down) [!]
-- Dinit [X] (Waiting for GCC and Glibc)
+## Roadmap
+### Phase 2 (ISO Build and boot)
+- Limine [X]
+- OpenRC [X]
