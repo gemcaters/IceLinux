@@ -5,7 +5,7 @@
 
 # Notice
 
-- If you dislike vibe-coded projects, feel free to skip this repository.
+- If you dislike vibe-coded projects, feel free to skip this repository. (Halfly vibecode)
 - This distro is currently pre-alpha. Expect bugs when the ISO is published.
 
 # State - Phase 1
