@@ -13,6 +13,7 @@
 - [X] Binutils
 - [ ] Glibc (Configured)
 - [ ] GCC (Stripped down)
+- [ ] Linux LTS
 
 ## Roadmap
 
