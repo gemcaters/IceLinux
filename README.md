@@ -1,6 +1,7 @@
 # IceLinux (Formerly Known as PineLinux)
 
 - No longer based on Debian. Now built from scratch.
+- A distros build from scartch
 
 # Notice
 
@@ -12,7 +13,7 @@
 - [X] BusyBox
 - [X] Binutils
 - [ ] Glibc (Configured)
-- [ ] GCC (Stripped down)
+- [ ] GCC (Stripped down) (In progress)
 - [ ] Linux LTS
 
 ## Roadmap
