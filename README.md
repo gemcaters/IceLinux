@@ -14,7 +14,8 @@
 - [X] Binutils
 - [X] Glibc (Configured) (Waiting fix)
 - [X] GCC (Stripped down) (Pending fix)
-- [⏳] Linux LTS
+- [X] Linux LTS
+- [🛠️] Final touch!
 
 ## Roadmap
 
