@@ -8,22 +8,22 @@
 - If you dislike vibe-coded projects, feel free to skip this repository. (Halfly vibecode)
 - This distro is currently pre-alpha. Expect bugs when the ISO is published.
 
-# State - Phase 1
+# State - Phase 2: ISO Build and Boot
 
+- [ ] Limine
+- [ ] OpenRC
+- [ ] More components may be added.
+
+
+## Roadmap
+
+## Phase 1 : Constructing distros
 - [X] BusyBox
 - [X] Binutils
 - [X] Glibc (Configured) (Waiting fix)
 - [X] GCC (Stripped down) (Pending fix)
 - [X] Linux LTS
-- [🛠️] Final touch!
-
-## Roadmap
-
-### Phase 2: ISO Build and Boot
-
-- [ ] Limine
-- [ ] OpenRC
-- [ ] More components may be added.
+- [X] Final touch!
 
 ### Phase 3: Installer
 
